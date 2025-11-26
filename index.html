@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Eye - Consejos de Seguridad</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8e1;
+  color: #222;
+  text-align: center;
+}
+header {
+  background: linear-gradient(90deg,#b8860b,#ffd700);
+  padding: 50px;
+  color: white;
+}
+h1 { margin: 0; font-size: 32px; }
+.contenedor {
+  max-width:900px;
+  margin:30px auto;
+  padding:20px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  text-align:left;
+}
+h2 { color:#b8860b; }
+.tarjeta {
+  border:1px solid #b8860b;
+  border-radius:10px;
+  padding:15px;
+  margin:10px 0;
+  background:#fff4e0;
+  cursor:pointer;
+  transition: transform 0.2s;
+}
+.tarjeta:hover { transform: scale(1.05); background:#ffe08c; }
+.checklist li {
+  margin:10px 0;
+  font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Golden Eye</h1>
+<p>Consejos para proteger tu dinero y evitar estafas</p>
+</header>
+
+<div class="contenedor">
+<h2>💡 Cómo proteger tu dinero</h2>
+<ul class="checklist">
+  <li>✔ Usa autenticación de dos factores (2FA) en todas tus cuentas.</li>
+  <li>✔ No compartas nunca tus claves privadas o contraseñas.</li>
+  <li>✔ Verifica siempre los enlaces antes de hacer clic.</li>
+  <li>✔ Usa wallets seguras y, si es posible, billeteras frías offline.</li>
+  <li>✔ Mantén copias de seguridad de tus wallets en lugares seguros.</li>
+  <li>✔ Desconfía de promesas de ganancias rápidas o garantizadas.</li>
+  <li>✔ Mantente informado sobre noticias y alertas de seguridad.</li>
+</ul>
+
+<h2>⚠️ Modalidades de robo más comunes</h2>
+<div class="tarjeta" onclick="alert('Phishing: correos, mensajes o sitios falsos que buscan tus claves o información personal.')">
+🔹 Phishing</div>
+<div class="tarjeta" onclick="alert('Estafas Ponzi / Pirámides: se paga a los antiguos inversores con dinero de los nuevos.')">
+🔹 Estafas Ponzi</div>
+<div class="tarjeta" onclick="alert('Apps falsas o maliciosas que prometen duplicar dinero o dar beneficios.')">
+🔹 Apps falsas</div>
+<div class="tarjeta" onclick="alert('Falsos asesores financieros que buscan acceso a tus cuentas o fondos.')">
+🔹 Falsos asesores</div>
+<div class="tarjeta" onclick="alert('Robos en redes sociales: mensajes con enlaces engañosos para robar tus fondos.')">
+🔹 Robo en redes sociales</div>
+</div>
+
+<footer style="background:#b8860b; color:white; text-align:center; padding:15px;">© 2025 – Golden Eye</footer>
+
+</body>
+</html>
